@@ -1,1 +1,20 @@
-{"version":"1.0.6","url":"https://github.com/mukndd/chromelo-releases/releases/download/v1.0.6/Chromelo-Setup-1.0.6.exe","sha256":"5c5c075878acbfb5d316348a6b927b87b61985d0849ee0ec37e243e2cbabf65d"}
+{
+  "version": "1.0.7",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.0.7/Chromelo-Setup-1.0.7.exe",
+  "sha256": "bac318387e2094712fdf6035b5145b0d7aa1c89218dab142ea18a66d8141f7e6",
+  "changes": [
+    {
+      "headline": "Playing music",
+      "detail": "Click a cassette to start music in Spotify. You can pause, resume and skip tracks from the desktop."
+    },
+    {
+      "headline": "Your desktop",
+      "detail": "Chromelo starts again when you sign in. Your wallpaper and saved items return if the taskbar restarts."
+    },
+    {
+      "headline": "Installing and updating",
+      "detail": "Updates show what changed. Uninstalling removes the app and restores your wallpaper. Your saved artwork and settings stay on this PC."
+    }
+  ],
+  "notes": "Playing music\nClick a cassette to start music in Spotify. You can pause, resume and skip tracks from the desktop.\n\nYour desktop\nChromelo starts again when you sign in. Your wallpaper and saved items return if the taskbar restarts.\n\nInstalling and updating\nUpdates show what changed. Uninstalling removes the app and restores your wallpaper. Your saved artwork and settings stay on this PC."
+}
