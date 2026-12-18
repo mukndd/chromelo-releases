@@ -1,0 +1,54 @@
+name: Clean Mac tester install
+on:
+  push:
+    branches: [codex/mac-tester-qa]
+    paths: [.github/workflows/mac-install.yml]
+permissions: {}
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - name: Verify public DMG, install, launch and reopen
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          file=Chromelo-1.1.2.dmg
+          curl --retry 3 -fsSL "https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.1.2/$file" -o "$file"
+          echo "e94ffc6519c60184c8668918656c149be9ead8d03daeb713767ce580548143ad  $file" | shasum -a 256 -c -
+          codesign --verify --strict "$file"
+          xcrun stapler validate "$file"
+          spctl --assess --type open --context context:primary-signature "$file"
+          mount=$(mktemp -d)
+          hdiutil attach -nobrowse -readonly -mountpoint "$mount" "$file"
+          app="$HOME/Applications/Chromelo.app"
+          [[ ! -e "$app" ]]
+          mkdir -p "$HOME/Applications"
+          ditto "$mount/Chromelo.app" "$app"
+          hdiutil detach "$mount"
+          lipo "$app/Contents/MacOS/Chromelo" -verify_arch arm64 x86_64
+          codesign --verify --deep --strict -R '=anchor apple generic and certificate leaf[subject.OU] = "N8QMG9PYLX" and identifier "art.chromelo.desktop" and info[CFBundleShortVersionString] = "1.1.2"' "$app"
+          xcrun stapler validate "$app"
+          spctl --assess --type execute "$app"
+          prefs="$HOME/Library/Application Support/Chromelo"
+          [[ ! -e "$prefs/desktop.json" ]]
+          for stage in welcome Settings; do
+            open -n --stderr "$PWD/$stage.log" "$app"
+            for i in {1..45}; do
+              if grep -q "Chromelo $stage opened" "$stage.log" && grep -q 'Chromelo desktop rendered' "$stage.log" && grep -q 'Chromelo Now Playing connected' "$stage.log"; then break; fi
+              sleep 1
+            done
+            cat "$stage.log"
+            grep -q "Chromelo $stage opened" "$stage.log"
+            grep -q 'Chromelo desktop rendered' "$stage.log"
+            grep -q 'Chromelo Now Playing connected' "$stage.log"
+            awk '/Chromelo frame/ {for(i=1;i<=NF;i++) v[$i]=$(i+1)} END {exit !(v["level"]==v["icons"]-1 && v["clickThrough"]==1 && v["transparent"]==1)}' "$stage.log"
+            kill "$(pgrep -x Chromelo)"
+            sleep 2
+            mkdir -p "$prefs"
+            echo '{"Element":"Lyrics A","Lyrics":true,"Player":"Automatic"}' > "$prefs/desktop.json"
+          done
