@@ -1,0 +1,96 @@
+name: Mac tester in-place recovery
+on:
+  push:
+    branches: [codex/mac-tester-qa]
+    paths: [.github/workflows/mac-upgrade.yml]
+permissions: {}
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        previous: ['1.0.0', '1.1.1']
+    runs-on: macos-15
+    timeout-minutes: 18
+    env:
+      FROM_VERSION: ${{ matrix.previous }}
+    steps:
+      - name: Install old tester and exercise the live update offer
+        run: |
+          set -euo pipefail
+          [[ ${GITHUB_ACTIONS:-} == true && $RUNNER_OS == macOS ]]
+          cd "$RUNNER_TEMP"
+          app="$HOME/Applications/Chromelo.app"
+          prefs="$HOME/Library/Application Support/Chromelo"
+          [[ ! -e "$app" && ! -e "$prefs/desktop.json" ]]
+          mkdir -p "$HOME/Applications" "$prefs"
+          version(){ plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist"; }
+          case "$FROM_VERSION" in
+            1.0.0) tag=mac-v1.0.0-tester.1; hash=4ccd426fcce0dc37ea9d00d54c88ad4213b908be1834377dee98bdf083838b43 ;;
+            1.1.1) tag=mac-v1.1.1; hash=22255cba721ea03a06e4b0d52a9bb16d30cb6756d9f54d4633d70044b3c8ce4a ;;
+            *) exit 1 ;;
+          esac
+          curl -fsSL "https://github.com/mukndd/chromelo-releases/releases/download/$tag/Chromelo-$FROM_VERSION.dmg" -o old.dmg
+          echo "$hash  old.dmg" | shasum -a 256 -c -
+          mount=$(mktemp -d)
+          hdiutil attach -nobrowse -readonly -mountpoint "$mount" old.dmg
+          ditto "$mount/Chromelo.app" "$app"
+          hdiutil detach "$mount"
+          [[ $(version) == "$FROM_VERSION" ]]
+          codesign --verify --deep --strict "$app"
+          printf '%s\n' '{"Element":"Lyrics A","Lyrics":true,"Player":"Automatic"}' > "$prefs/desktop.json"
+          open -n --stderr "$PWD/original.log" "$app"
+          sleep 8
+          cat original.log
+          grep 'Chromelo Settings opened' original.log
+          kill "$(pgrep -x Chromelo)"
+          sleep 3
+          url=https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.1.2/Chromelo-1.1.2.dmg
+          for i in {1..48}; do
+            curl -fsSL https://mukndd.github.io/chromelo-releases/latest-mac.json -o offer.json
+            if [[ $(plutil -extract url raw offer.json) == "$url" ]]; then break; fi
+            sleep 15
+          done
+          [[ $(plutil -extract url raw offer.json) == "$url" ]]
+          curl -fsSL "$url" -o repair.dmg
+          echo "$(plutil -extract sha256 raw offer.json)  repair.dmg" | shasum -a 256 -c -
+          echo "e94ffc6519c60184c8668918656c149be9ead8d03daeb713767ce580548143ad  repair.dmg" | shasum -a 256 -c -
+          xcrun stapler validate repair.dmg
+          hdiutil attach -readonly -nobrowse repair.dmg -plist > attached.plist
+          volume=$(python3 -c 'import plistlib; print(next(v["mount-point"] for v in plistlib.load(open("attached.plist","rb"))["system-entities"] if "mount-point" in v))')
+          trap 'hdiutil detach "$volume" || true' EXIT
+          open -n --stderr "$PWD/tester.log" "$volume/Chromelo.app"
+          sleep 12
+          cat tester.log
+          grep "Chromelo verified previous tester $FROM_VERSION" tester.log
+          old=$(pgrep -x Chromelo)
+          cat > click.swift <<'SWIFT'
+          import Cocoa
+          let list = CGWindowListCopyWindowInfo([.optionOnScreenOnly], kCGNullWindowID) as! [[String:Any]]
+          let windows = list.filter { ($0["kCGWindowOwnerPID"] as? Int) == Int(CommandLine.arguments[1]) }
+          for w in windows { print(w["kCGWindowBounds"]!) }
+          guard let rect = windows.compactMap({ CGRect(dictionaryRepresentation: $0["kCGWindowBounds"] as! CFDictionary) }).first(where:{abs($0.width-560)<3 && $0.height>=520}) else {exit(2)}
+          let point = CGPoint(x:rect.maxX-96,y:rect.maxY-39)
+          print("Update offer found. Posting Update click",point,CGPreflightPostEventAccess())
+          for kind in [CGEventType.mouseMoved,.leftMouseDown,.leftMouseUp] {
+              CGEvent(mouseEventSource:nil,mouseType:kind,mouseCursorPosition:point,mouseButton:.left)!.post(tap:.cghidEventTap)
+              usleep(120000)
+          }
+          SWIFT
+          swift click.swift "$old"
+          for i in {1..90}; do
+            if [[ $(version) == "${EXPECTED_VERSION:-1.1.2}" ]] && ! kill -0 "$old" 2>/dev/null && pgrep -x Chromelo; then
+              sleep 6
+              ps -p "$(pgrep -x Chromelo)" -o command= | grep -F "$app/Contents/MacOS/Chromelo"
+              cat tester.log
+              codesign --verify --strict --deep "$app"
+              xcrun stapler validate "$app"
+              grep 'Lyrics A' "$prefs/desktop.json"
+              echo "Tester upgraded in place to $(version) and relaunched"
+              exit 0
+            fi
+            if grep -qiE "invalid requirement|No such file|rejected|failed to satisfy" tester.log; then break; fi
+            sleep 2
+          done
+          cat tester.log
+          exit 1
