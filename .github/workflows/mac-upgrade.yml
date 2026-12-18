@@ -10,7 +10,7 @@ jobs:
       fail-fast: false
       matrix:
         previous: ['1.0.0', '1.1.1']
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 18
     env:
       FROM_VERSION: ${{ matrix.previous }}
@@ -94,3 +94,4 @@ jobs:
           done
           cat tester.log
           exit 1
+
