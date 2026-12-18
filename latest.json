@@ -1,19 +1,20 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.0/Chromelo-Setup-1.1.0.exe",
-  "sha256": "03c1abb59fd036cdc0da48a1a42cda7863a21e55fcfc07173815e069dab4cb84",
+  "version": "1.0.7",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.0.7/Chromelo-Setup-1.0.7.exe",
+  "sha256": "bac318387e2094712fdf6035b5145b0d7aa1c89218dab142ea18a66d8141f7e6",
   "changes": [
     {
-      "headline": "More ways to play music",
-      "detail": "Your wallpaper now follows more music apps and local files."
+      "headline": "Playing music",
+      "detail": "Click a cassette to start music in Spotify. You can pause, resume and skip tracks from the desktop."
     },
     {
-      "headline": "10 ready-made desktops",
-      "detail": "Pick a layout in Composer and make it your own."
+      "headline": "Your desktop",
+      "detail": "Chromelo starts again when you sign in. Your wallpaper and saved items return if the taskbar restarts."
     },
     {
-      "headline": "Pause on covered screens",
-      "detail": "Chromelo can pause a hidden wallpaper while the others keep moving."
+      "headline": "Installing and updating",
+      "detail": "Updates show what changed. Uninstalling removes the app and restores your wallpaper. Your saved artwork and settings stay on this PC."
     }
-  ]
+  ],
+  "notes": "Playing music\nClick a cassette to start music in Spotify. You can pause, resume and skip tracks from the desktop.\n\nYour desktop\nChromelo starts again when you sign in. Your wallpaper and saved items return if the taskbar restarts.\n\nInstalling and updating\nUpdates show what changed. Uninstalling removes the app and restores your wallpaper. Your saved artwork and settings stay on this PC."
 }
