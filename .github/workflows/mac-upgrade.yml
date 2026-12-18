@@ -89,7 +89,7 @@ jobs:
               echo "Tester upgraded in place to $(version) and relaunched"
               exit 0
             fi
-            if grep -qiE "invalid requirement|No such file|rejected|failed to satisfy" tester.log; then break; fi
+            if grep -qiE "invalid requirement|No such file|rejected" tester.log; then break; fi
             sleep 2
           done
           cat tester.log
