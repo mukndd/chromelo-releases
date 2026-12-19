@@ -1,19 +1,19 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.1/Chromelo-Setup-1.1.1.exe",
-  "sha256": "576de0159404b1bc1aa6c22f83ef66f714111064bf727fb7af1ebcca765bf808",
+  "version": "1.1.2",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.2/Chromelo-Setup-1.1.2.exe",
+  "sha256": "0b886744d34ec8bdc0d12f77a87aa845d13cb76a9f782f28cb8684ff823611ce",
   "changes": [
     {
-      "headline": "Keep your saved desktop",
-      "detail": "Settings from 1.0.6 and 1.0.7 now load even after 1.1.0 has started. Your elements and saved layouts stay with you."
+      "headline": "New: Long Exposure",
+      "detail": "Turn it on in Settings and your music draws fading light trails on the wallpaper. It stays off until you choose it."
     },
     {
-      "headline": "Desktop content restored",
-      "detail": "The app includes its desktop content again, with restored music objects and the Ridge light scene."
+      "headline": "It rests when it should",
+      "detail": "The trails stop when the music pauses, when a window covers the wallpaper, or when reduced motion is on."
     },
     {
-      "headline": "Safer settings recovery",
-      "detail": "Chromelo keeps a recovery copy if your settings file is missing or unreadable, while preserving your device and licence records."
+      "headline": "Mac build work moved to main",
+      "detail": "Behind the scenes, and not a Mac release. Nothing changes for Windows because of it."
     }
   ]
 }
