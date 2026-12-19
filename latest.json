@@ -10,10 +10,6 @@
     {
       "headline": "It rests when it should",
       "detail": "The trails stop when the music pauses, when a window covers the wallpaper, or when reduced motion is on."
-    },
-    {
-      "headline": "Mac build work moved to main",
-      "detail": "Behind the scenes, and not a Mac release. Nothing changes for Windows because of it."
     }
   ]
 }
