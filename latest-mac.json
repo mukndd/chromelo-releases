@@ -1,1 +1,20 @@
-{"version":"1.1.2","url":"https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.1.2/Chromelo-1.1.2.dmg","sha256":"e94ffc6519c60184c8668918656c149be9ead8d03daeb713767ce580548143ad"}
+{
+  "version": "1.1.2",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.1.2/Chromelo-1.1.2.dmg",
+  "sha256": "e94ffc6519c60184c8668918656c149be9ead8d03daeb713767ce580548143ad",
+  "size": 116084942,
+  "changes": [
+    {
+      "headline": "Update in place",
+      "detail": "Quit Chromelo, leave the app in Applications, open Chromelo from this disk image and click Update."
+    },
+    {
+      "headline": "Signed and notarised",
+      "detail": "The app and the disk image are signed, notarised and stapled."
+    },
+    {
+      "headline": "Needs macOS 14 or later",
+      "detail": "This is the Mac tester build. It runs on Apple silicon and Intel."
+    }
+  ]
+}
