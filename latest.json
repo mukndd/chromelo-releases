@@ -1,20 +1,20 @@
 {
-  "version": "1.1.3",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.3/Chromelo-Setup-1.1.3.exe",
-  "sha256": "510a0d07dd9926387fee8609642091a016c42d8e24223bcd2fe5e664c6679856",
+  "version": "1.1.4",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.4/Chromelo-Setup-1.1.4.exe",
+  "sha256": "7bc380e628414cb6e8dce4bf5c8cc0808f790854e662b7e499addfb5f7a2fee5",
   "changes": [
     {
-      "headline": "A new turntable",
-      "detail": "The record spins up as the song starts. The arm follows the track and lifts when you pause."
+      "headline": "Fewer, cleaner templates",
+      "detail": "Four ready-made desktops instead of ten, and every card is a picture of the finished desktop rather than a drawing."
     },
     {
-      "headline": "A clear-shell cassette",
-      "detail": "Your cover shows through the window as the tape moves between the reels. Hover over the playback control to see the track title."
+      "headline": "Four backgrounds",
+      "detail": "Solid colour, gradient studio, your own image and live sky. The photo scenes and the sign scene are gone."
     },
     {
-      "headline": "Update in one window",
-      "detail": "See the download size, follow the progress and restart Chromelo when the update is ready."
+      "headline": "The vinyl is a real record",
+      "detail": "A photograph of an actual pressing. With cover prints the song cover on the label; Disc only shows the record as photographed."
     }
   ],
-  "size": 103057979
+  "size": 68816251
 }
