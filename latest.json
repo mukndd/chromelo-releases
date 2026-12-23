@@ -1,20 +1,20 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.5/Chromelo-Setup-1.1.5.exe",
-  "sha256": "a8299376a266729d4fd3272aee2e50b9f09b3ae5ffc95eb57e8af6a4f7a7a67d",
+  "version": "1.1.6",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.6/Chromelo-Setup-1.1.6.exe",
+  "sha256": "c883b8976169cafb1e9876b851d61c1708f3caadd15c475f4eaf8ef5cbaa0910",
   "changes": [
     {
-      "headline": "Three packs, delivered when you need them",
-      "detail": "Night sky, Objects and Composer are separate packs now. Each downloads when you first open it with a key or during your 48-hour trial."
+      "headline": "Everything is unlocked during the free launch",
+      "detail": "No locks, no prompts to buy, nothing held back until 31 December."
     },
     {
-      "headline": "Lighter on your computer",
-      "detail": "The composer no longer redraws itself every moment, and clicking a piece on the desktop leaves Spotify where it was."
+      "headline": "The turntable shows up properly again",
+      "detail": "Elements keep their own thumbnails instead of going missing. The list no longer shows the same item twice, and every row shows its own object."
     },
     {
-      "headline": "A clearer first tour",
-      "detail": "The tour now shows how to move, resize, rotate, hide and delete a piece, the difference between temporary and permanent, and where to claim your free copy."
+      "headline": "The update window no longer cuts its text off",
+      "detail": "Fewer repeated hints in the panels."
     }
   ],
-  "size": 64780279
+  "size": 69944840
 }
