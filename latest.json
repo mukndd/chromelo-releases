@@ -1,20 +1,16 @@
 {
-  "version": "1.1.6",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.6/Chromelo-Setup-1.1.6.exe",
-  "sha256": "c883b8976169cafb1e9876b851d61c1708f3caadd15c475f4eaf8ef5cbaa0910",
+  "version": "1.1.7",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.7/Chromelo-Setup-1.1.7.exe",
+  "sha256": "96d95f79448e024c2fb26e36268f0ec62c042a2325fece1eb0aa666108befcf1",
   "changes": [
     {
-      "headline": "Everything is unlocked during the free launch",
-      "detail": "No locks, no prompts to buy, nothing held back until 31 December."
+      "headline": "The element list shows every name in full",
+      "detail": "Names no longer break partway through a word, and the line under each one can be read."
     },
     {
-      "headline": "The turntable shows up properly again",
-      "detail": "Elements keep their own thumbnails instead of going missing. The list no longer shows the same item twice, and every row shows its own object."
-    },
-    {
-      "headline": "The update window no longer cuts its text off",
-      "detail": "Fewer repeated hints in the panels."
+      "headline": "Nothing is cut off on smaller screens",
+      "detail": "The first screen and the composer now fit laptops, 150% scaling and the smallest window."
     }
   ],
-  "size": 69944840
+  "size": 69929132
 }
