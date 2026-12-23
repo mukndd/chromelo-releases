@@ -1,20 +1,20 @@
 {
-  "version": "1.1.4",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.4/Chromelo-Setup-1.1.4.exe",
-  "sha256": "7bc380e628414cb6e8dce4bf5c8cc0808f790854e662b7e499addfb5f7a2fee5",
+  "version": "1.1.5",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.5/Chromelo-Setup-1.1.5.exe",
+  "sha256": "a8299376a266729d4fd3272aee2e50b9f09b3ae5ffc95eb57e8af6a4f7a7a67d",
   "changes": [
     {
-      "headline": "Fewer, cleaner templates",
-      "detail": "Four ready-made desktops instead of ten, and every card is a picture of the finished desktop rather than a drawing."
+      "headline": "Three packs, delivered when you need them",
+      "detail": "Night sky, Objects and Composer are separate packs now. Each downloads when you first open it with a key or during your 48-hour trial."
     },
     {
-      "headline": "Four backgrounds",
-      "detail": "Solid colour, gradient studio, your own image and live sky. The photo scenes and the sign scene are gone."
+      "headline": "Lighter on your computer",
+      "detail": "The composer no longer redraws itself every moment, and clicking a piece on the desktop leaves Spotify where it was."
     },
     {
-      "headline": "The vinyl is a real record",
-      "detail": "A photograph of an actual pressing. With cover prints the song cover on the label; Disc only shows the record as photographed."
+      "headline": "A clearer first tour",
+      "detail": "The tour now shows how to move, resize, rotate, hide and delete a piece, the difference between temporary and permanent, and where to claim your free copy."
     }
   ],
-  "size": 68816251
+  "size": 64780279
 }
