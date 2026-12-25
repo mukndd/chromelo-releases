@@ -1,16 +1,20 @@
 {
-  "version": "1.1.7",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.7/Chromelo-Setup-1.1.7.exe",
-  "sha256": "96d95f79448e024c2fb26e36268f0ec62c042a2325fece1eb0aa666108befcf1",
+  "version": "1.1.9",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.9/Chromelo-Setup-1.1.9.exe",
+  "sha256": "be20919e1f2e5c1266b95a22cdad58045214c3a691ed6be505b6c5f66283f257",
   "changes": [
     {
-      "headline": "The element list shows every name in full",
-      "detail": "Names no longer break partway through a word, and the line under each one can be read."
+      "headline": "Lyrics are bare text now, with no panel behind them",
+      "detail": "New lyrics appear one word at a time. Under Look, choose Box for the whole line and the song name."
     },
     {
-      "headline": "Nothing is cut off on smaller screens",
-      "detail": "The first screen and the composer now fit laptops, 150% scaling and the smallest window."
+      "headline": "New looks for cassettes, covers and records",
+      "detail": "New cassette shells, clear CD cases for your cover and new vinyl pressings. Pick a look before you add one."
+    },
+    {
+      "headline": "A repeat free-copy claim now says why",
+      "detail": "If your email already has a free key, Chromelo tells you, instead of saying your copy was saved."
     }
   ],
-  "size": 69929132
+  "size": 78499627
 }
