@@ -1,20 +1,12 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.1/Chromelo-Setup-1.2.1.exe",
-  "sha256": "5a4eed353368855e973a720c3ec7a5e972d8b19acebd5adcb3789e8de44c2c94",
+  "version": "1.2.2",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.2/Chromelo-Setup-1.2.2.exe",
+  "sha256": "2f284a541c49898d739ae3bd9317934e68dc8cfedd31af655a30fb4e2716cf4f",
   "changes": [
     {
-      "headline": "Your licence keeps working offline",
-      "detail": "Once your key is confirmed, this PC stays unlocked with no internet, or when the licence service is down."
-    },
-    {
-      "headline": "Opening Chromelo again shows its window",
-      "detail": "If it is already running, the shortcut now brings the window to the front instead of doing nothing."
-    },
-    {
-      "headline": "Easier to read, and a smaller download",
-      "detail": "Large text on your desktop no longer shows through the Clear window material, and the installer is smaller."
+      "headline": "No more trial message during the free launch",
+      "detail": "Manage licence now says Chromelo is free until 31 January 2027, and only reports a trial as ended if one really did."
     }
   ],
-  "size": 80734642
+  "size": 80732135
 }
