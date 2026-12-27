@@ -1,20 +1,20 @@
 {
-  "version": "1.1.9",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.1.9/Chromelo-Setup-1.1.9.exe",
-  "sha256": "be20919e1f2e5c1266b95a22cdad58045214c3a691ed6be505b6c5f66283f257",
+  "version": "1.2.0",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.0/Chromelo-Setup-1.2.0.exe",
+  "sha256": "9167238992cd61929970b600b0b433f95097438015ebb42ec92d957195dde42d",
   "changes": [
     {
-      "headline": "Lyrics are bare text now, with no panel behind them",
-      "detail": "New lyrics appear one word at a time. Under Look, choose Box for the whole line and the song name."
+      "headline": "A new first run, with a check of your PC",
+      "detail": "Four short steps show you the composer, and Chromelo says plainly if anything on your PC will not work fully."
     },
     {
-      "headline": "New looks for cassettes, covers and records",
-      "detail": "New cassette shells, clear CD cases for your cover and new vinyl pressings. Pick a look before you add one."
+      "headline": "Only one Chromelo stays installed",
+      "detail": "Updates replace the copy you are running and remove old ones. A failed update now says so."
     },
     {
-      "headline": "A repeat free-copy claim now says why",
-      "detail": "If your email already has a free key, Chromelo tells you, instead of saying your copy was saved."
+      "headline": "Held words, window materials and a new music panel",
+      "detail": "Long sung words stretch, windows can be frosted or clear, and the panel follows the screen you are using."
     }
   ],
-  "size": 78499627
+  "size": 88435767
 }
