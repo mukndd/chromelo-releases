@@ -1,16 +1,12 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.2/Chromelo-Setup-1.2.2.exe",
-  "sha256": "2f284a541c49898d739ae3bd9317934e68dc8cfedd31af655a30fb4e2716cf4f",
+  "version": "1.2.3",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.3/Chromelo-Setup-1.2.3.exe",
+  "sha256": "626d43fdb681c9bc62628495f83574cc3d4db35b3462528d262541d785925c2c",
   "changes": [
     {
-      "headline": "No more trial message during the free launch",
-      "detail": "Manage licence now says Chromelo is free until 31 January 2027, and only reports a trial as ended if one really did."
-    },
-    {
-      "headline": "Settings shows how long Chromelo is free",
-      "detail": "Until you activate a key, the licence line in Settings reads Free until 31 January 2027 instead of a trial status."
+      "headline": "Free until 31 January 2027, then a 2 day trial",
+      "detail": "After that, a PC with no licence starts a 2 day trial and says so. Licensed PCs carry on as before, with a tidier licence window."
     }
   ],
-  "size": 80732135
+  "size": 80760339
 }
