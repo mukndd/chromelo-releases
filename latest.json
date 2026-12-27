@@ -1,20 +1,20 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.0/Chromelo-Setup-1.2.0.exe",
-  "sha256": "9167238992cd61929970b600b0b433f95097438015ebb42ec92d957195dde42d",
+  "version": "1.2.1",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.1/Chromelo-Setup-1.2.1.exe",
+  "sha256": "5a4eed353368855e973a720c3ec7a5e972d8b19acebd5adcb3789e8de44c2c94",
   "changes": [
     {
-      "headline": "A new first run, with a check of your PC",
-      "detail": "Four short steps show you the composer, and Chromelo says plainly if anything on your PC will not work fully."
+      "headline": "Your licence keeps working offline",
+      "detail": "Once your key is confirmed, this PC stays unlocked with no internet, or when the licence service is down."
     },
     {
-      "headline": "Only one Chromelo stays installed",
-      "detail": "Updates replace the copy you are running and remove old ones. A failed update now says so."
+      "headline": "Opening Chromelo again shows its window",
+      "detail": "If it is already running, the shortcut now brings the window to the front instead of doing nothing."
     },
     {
-      "headline": "Held words, window materials and a new music panel",
-      "detail": "Long sung words stretch, windows can be frosted or clear, and the panel follows the screen you are using."
+      "headline": "Easier to read, and a smaller download",
+      "detail": "Large text on your desktop no longer shows through the Clear window material, and the installer is smaller."
     }
   ],
-  "size": 88435767
+  "size": 80734642
 }
