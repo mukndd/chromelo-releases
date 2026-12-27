@@ -1,16 +1,1 @@
-{
-  "version": "1.2.2",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.2.2/Chromelo-1.2.2.dmg",
-  "sha256": "bad48d2f5113264ccf495298d5a71bf037540a390a533a0ea41ff9c55d805860",
-  "size": 162706262,
-  "changes": [
-    {
-      "headline": "Free until 31 January",
-      "detail": "The free launch runs to 31 January 2027, and Chromelo now says so."
-    },
-    {
-      "headline": "Steadier on your Mac",
-      "detail": "Only one copy runs, a damaged layout is kept, display changes leave no old wallpaper behind, and it pauses when your Mac is locked."
-    }
-  ]
-}
+{"version":"1.2.3","url":"https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.2.3/Chromelo-1.2.3.dmg","sha256":"6bd50a45279e8d303696ed4982481df979100f7b113dc419463667f8adc6d51c","size":162797564,"changes":[{"headline":"Free forever if you claim before 31 January 2027","detail":"After that, a 2 day trial, then $6.99 once."},{"headline":"Steadier on the desktop and side panel","detail":"Only one Chromelo runs, a damaged layout is kept and recovered, and changing displays no longer piles up memory."}]}
