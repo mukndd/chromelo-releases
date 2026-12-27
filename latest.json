@@ -1,16 +1,16 @@
 {
-  "version": "1.2.5",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.5/Chromelo-Setup-1.2.5.exe",
-  "sha256": "71b8129a7b7fab2c240e8fa3a55e44c3bc318a080cf75e27f2d39ce57709c4e0",
+  "version": "1.2.6",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.6/Chromelo-Setup-1.2.6.exe",
+  "sha256": "03456cf70c28e43ecad0febfd379d4632d533201c55352ff8fbec44d28eef482",
   "changes": [
     {
-      "headline": "The side panel opens and closes smoothly",
-      "detail": "The blur behind it moves with the panel instead of running ahead of it, and its edge no longer jitters."
+      "headline": "You stay on the newest Chromelo",
+      "detail": "From this version on, older copies and installers give way to a newer Chromelo, sign-in included."
     },
     {
-      "headline": "The panel's button follows you to your other screen",
-      "detail": "It fades across to the display you are working on, shows its arrow there and opens the panel."
+      "headline": "A quieter side panel button",
+      "detail": "No more outline or box on it. The arrow brightens under the pointer and dips when you press."
     }
   ],
-  "size": 80764838
+  "size": 80759780
 }
