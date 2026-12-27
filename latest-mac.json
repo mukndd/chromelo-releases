@@ -1,16 +1,16 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.2.1/Chromelo-1.2.1.dmg",
-  "sha256": "83622b91039300e9e2705b1048dc1f064dadd4b40f46535fe1feea5420241bac",
-  "size": 162679940,
+  "version": "1.2.2",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.2.2/Chromelo-1.2.2.dmg",
+  "sha256": "bad48d2f5113264ccf495298d5a71bf037540a390a533a0ea41ff9c55d805860",
+  "size": 162706262,
   "changes": [
     {
-      "detail": "Place elements on your wallpaper and follow playback from the side panel.",
-      "headline": "Updated composer and side panel"
+      "headline": "Free until 31 January",
+      "detail": "The free launch runs to 31 January 2027, and Chromelo now says so."
     },
     {
-      "detail": "Chromelo checks Music for cover art when the media session leaves it out.",
-      "headline": "Album artwork from Music"
+      "headline": "Steadier on your Mac",
+      "detail": "Only one copy runs, a damaged layout is kept, display changes leave no old wallpaper behind, and it pauses when your Mac is locked."
     }
   ]
 }
