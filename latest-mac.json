@@ -1,1 +1,16 @@
-{"version":"1.1.9","url":"https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.1.9/Chromelo-1.1.9.dmg","sha256":"28682993bc3aab5e3eef5d0c0734d69b217f3e40cce219adae4412d8222d84f2","size":157362292,"changes":[{"headline":"The turntable keys and pitch slider work","detail":"33, 45 and pitch from -8 to +8 change how fast the record turns, not your music. The speed in use is lit. Reset centres the pitch."},{"headline":"The shine stays still","detail":"The record and its cover turn under a highlight and strobe ring that stay where they are."}]}
+{
+  "version": "1.2.1",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.2.1/Chromelo-1.2.1.dmg",
+  "sha256": "83622b91039300e9e2705b1048dc1f064dadd4b40f46535fe1feea5420241bac",
+  "size": 162679940,
+  "changes": [
+    {
+      "detail": "Place elements on your wallpaper and follow playback from the side panel.",
+      "headline": "Updated composer and side panel"
+    },
+    {
+      "detail": "Chromelo checks Music for cover art when the media session leaves it out.",
+      "headline": "Album artwork from Music"
+    }
+  ]
+}
