@@ -6,6 +6,10 @@
     {
       "headline": "No more trial message during the free launch",
       "detail": "Manage licence now says Chromelo is free until 31 January 2027, and only reports a trial as ended if one really did."
+    },
+    {
+      "headline": "Settings shows how long Chromelo is free",
+      "detail": "Until you activate a key, the licence line in Settings reads Free until 31 January 2027 instead of a trial status."
     }
   ],
   "size": 80732135
