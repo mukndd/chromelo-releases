@@ -1,12 +1,12 @@
 {
-  "version": "1.2.3",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.3/Chromelo-Setup-1.2.3.exe",
-  "sha256": "626d43fdb681c9bc62628495f83574cc3d4db35b3462528d262541d785925c2c",
+  "version": "1.2.4",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.4/Chromelo-Setup-1.2.4.exe",
+  "sha256": "4e5e453e1ec543d62431d2951df91e30c15f7920185be17295eea52a718b8b1c",
   "changes": [
     {
-      "headline": "Free until 31 January 2027, then a 2 day trial",
-      "detail": "After that, a PC with no licence starts a 2 day trial and says so. Licensed PCs carry on as before, with a tidier licence window."
+      "headline": "Nothing in the app has changed",
+      "detail": "Chromelo works the same as 1.2.3. This release only changes how updates are published."
     }
   ],
-  "size": 80760339
+  "size": 80750675
 }
