@@ -1,20 +1,20 @@
 {
-  "version": "1.2.7",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.7/Chromelo-Setup-1.2.7.exe",
-  "sha256": "601fe92109a7420ff8c10bb140ed082fb89aca5171f0e30ec86af62d751efd6c",
+  "version": "1.2.8",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.8/Chromelo-Setup-1.2.8.exe",
+  "sha256": "56f2326b22dc84e50d29a02ba96d8b6c082ddc53ab7f4889e5c4cbda13e65ca8",
   "changes": [
     {
-      "headline": "Night sky runs much cooler",
-      "detail": "It now asks far less of your graphics card and processor, so laptop fans have much less to do."
+      "headline": "Holds still when you are busy",
+      "detail": "Heavy work now stops every element, not just the background, and it all starts again on its own."
     },
     {
-      "headline": "Calmer Night sky settings",
-      "detail": "Less text, sections that open when you want them, and no more preset or reset buttons."
+      "headline": "A heads-up on crowded screens",
+      "detail": "Add more than your system can comfortably run on a screen and Chromelo tells you once. Nothing is blocked."
     },
     {
-      "headline": "No more button in the corner",
-      "detail": "Show or hide your desktop icons from Settings or from the Chromelo tray menu."
+      "headline": "A bell in the side panel",
+      "detail": "It shows how full your screen is, with a dot when Chromelo is holding still or is back to normal."
     }
   ],
-  "size": 80770085
+  "size": 80762087
 }
