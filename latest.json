@@ -1,20 +1,20 @@
 {
-  "version": "1.2.8",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.8/Chromelo-Setup-1.2.8.exe",
-  "sha256": "56f2326b22dc84e50d29a02ba96d8b6c082ddc53ab7f4889e5c4cbda13e65ca8",
+  "version": "1.2.9",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.9/Chromelo-Setup-1.2.9.exe",
+  "sha256": "f23b11254f559b7985bdf49fb7a0fd48c40845636360a61d423f49fcce85b430",
   "changes": [
     {
-      "headline": "Holds still when you are busy",
-      "detail": "Heavy work now stops every element, not just the background, and it all starts again on its own."
+      "headline": "Choose the lyric cloud's colour",
+      "detail": "Song follows the cover and eases from track to track, Wallpaper takes your wallpaper's colour, Manual is a colour you pick."
     },
     {
-      "headline": "A heads-up on crowded screens",
-      "detail": "Add more than your system can comfortably run on a screen and Chromelo tells you once. Nothing is blocked."
+      "headline": "Picked colours are now exact",
+      "detail": "Colour picks saved before this update now show as the exact colour you chose, so a saved desktop can look slightly different after updating."
     },
     {
-      "headline": "A bell in the side panel",
-      "detail": "It shows how full your screen is, with a dot when Chromelo is holding still or is back to normal."
+      "headline": "Moving again in seconds",
+      "detail": "After a burst of heavy work, everything starts moving again within seconds, even when free memory is on the low side."
     }
   ],
-  "size": 80762087
+  "size": 80799024
 }
