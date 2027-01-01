@@ -1,20 +1,16 @@
 {
-  "version": "1.2.9",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.2.9/Chromelo-Setup-1.2.9.exe",
-  "sha256": "f23b11254f559b7985bdf49fb7a0fd48c40845636360a61d423f49fcce85b430",
+  "version": "1.3.0",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.3.0/Chromelo-Setup-1.3.0.exe",
+  "sha256": "a906ab7f286aae70643717357fed0c6a484fd7e1248e0d6f5dd0d9fa0895dbb9",
   "changes": [
     {
-      "headline": "Choose the lyric cloud's colour",
-      "detail": "Song follows the cover and eases from track to track, Wallpaper takes your wallpaper's colour, Manual is a colour you pick."
+      "headline": "Try Chromelo for two days",
+      "detail": "Start the trial when you are ready. After two days, enter your existing key or buy Chromelo once."
     },
     {
-      "headline": "Picked colours are now exact",
-      "detail": "Colour picks saved before this update now show as the exact colour you chose, so a saved desktop can look slightly different after updating."
-    },
-    {
-      "headline": "Moving again in seconds",
-      "detail": "After a burst of heavy work, everything starts moving again within seconds, even when free memory is on the low side."
+      "headline": "One purchase includes all packs",
+      "detail": "The app shows the same price as the website. Separate pack offers are gone, and your existing keys still work."
     }
   ],
-  "size": 80799024
+  "size": 65208204
 }
