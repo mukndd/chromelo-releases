@@ -1,16 +1,12 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.3.0/Chromelo-Setup-1.3.0.exe",
-  "sha256": "a906ab7f286aae70643717357fed0c6a484fd7e1248e0d6f5dd0d9fa0895dbb9",
+  "version": "1.3.1",
+  "url": "https://github.com/mukndd/chromelo-releases/releases/download/v1.3.1/Chromelo-Setup-1.3.1.exe",
+  "sha256": "0db8aa402bbd7cf0a0bd606c67005691252353efc5b62ceeb92f4f6d17af7c4e",
   "changes": [
     {
-      "headline": "Try Chromelo for two days",
-      "detail": "Start the trial when you are ready. After two days, enter your existing key or buy Chromelo once."
-    },
-    {
-      "headline": "One purchase includes all packs",
-      "detail": "The app shows the same price as the website. Separate pack offers are gone, and your existing keys still work."
+      "headline": "More reliable lyric matching",
+      "detail": "Chromelo checks the artist, title and track length before showing lyrics and skips ambiguous matches."
     }
   ],
-  "size": 65208204
+  "size": 65432955
 }
