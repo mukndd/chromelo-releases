@@ -1,16 +1,1 @@
-{
-  "version": "1.3.0",
-  "url": "https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.3.0/Chromelo-1.3.0.dmg",
-  "sha256": "60b1e3cbe2a6f6f78a7b02dc9033491d05e7c735a49e9d1508509c0e88c5ef40",
-  "size": 162642798,
-  "changes": [
-    {
-      "headline": "Try Chromelo for two days",
-      "detail": "Start the trial when you are ready. After two days, enter your existing key or buy Chromelo once."
-    },
-    {
-      "headline": "One purchase includes all packs",
-      "detail": "The app shows the same price as the website. Separate pack offers are gone, and your existing keys still work."
-    }
-  ]
-}
+{"version":"1.2.4","url":"https://github.com/mukndd/chromelo-releases/releases/download/mac-v1.2.4/Chromelo-1.2.4.dmg","sha256":"69743946552793399a9f2a92759f6c3e4a75225ade6a0245bd87b2548fa40ebb","size":162873518,"changes":[{"headline":"The edge button answers with its arrow","detail":"The panel handle no longer lights up on hover; the arrow opens the panel."},{"headline":"A desktop that knows what your Mac can carry","detail":"Chromelo works out how many elements your Mac can hold, warns before the limit, and the side panel shows the count with a way to remove a few. The desktop holds still while the Mac is busy, and an older copy hands over to the newest one."}]}
